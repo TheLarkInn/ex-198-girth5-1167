@@ -2,6 +2,10 @@
   <img src="hero.png" alt="ex(198; {C3, C4}) >= 1167 extremal girth-5 graph" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://doi.org/10.5281/zenodo.25551382"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25551382.svg" alt="DOI 10.5281/zenodo.25551382" /></a>
+</p>
+
 # New Extremal Girth-5 Graph Lower Bound: ex(198; {C₃, C₄}) ≥ 1167
 
 An explicit, independently machine-verified simple undirected graph on **n = 198** vertices with **1,167** edges and **girth 5** (zero triangles C₃, zero 4-cycles C₄), strictly improving the published lower bound for [OEIS A006856](https://oeis.org/A006856):
@@ -76,6 +80,18 @@ lean ex_198_girth5_1167_cert.lean
 ---
 
 ## Citation & License
+
+### BibTeX
+```bibtex
+@dataset{larkin2026ex198girth5,
+  author    = {Sean Larkin},
+  title     = {New Extremal Girth-5 Graph Lower Bound: ex(198; {C3, C4}) >= 1167 (Lean 4.36.0 Pure-Kernel Verified)},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25551382},
+  url       = {https://doi.org/10.5281/zenodo.25551382}
+}
+```
 
 Dedicated to the public domain under **CC0 1.0 Universal** (`LICENSE`).
 Builds directly on the open dataset and problem formulation of:
