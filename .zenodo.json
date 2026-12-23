@@ -1,0 +1,29 @@
+{
+  "title": "New Extremal Girth-5 Graph Lower Bound: ex(198; {C3, C4}) >= 1167 (Lean 4.36.0 Pure-Kernel Verified)",
+  "description": "Explicit 198-vertex, 1167-edge simple undirected graph of girth 5 (zero C3, zero C4), strictly improving the published lower bound ex(198; {C3, C4}) >= 1166 from Goedgebeur, Jooken, Joret & Van den Eede (arXiv:2508.05562v2). Includes graph6 witness, JSON edge list, zero-dependency Python verifier, and standalone zero-Mathlib Lean 4.36.0 pure-kernel certificate (zero sorryAx, zero native_decide).",
+  "upload_type": "dataset",
+  "license": "cc-zero",
+  "creators": [
+    {
+      "name": "Larkin, Sean"
+    }
+  ],
+  "keywords": [
+    "extremal graph theory",
+    "girth 5",
+    "C4-free",
+    "OEIS A006856",
+    "combinatorics",
+    "Lean 4",
+    "formal verification",
+    "graph6"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.2508.05562",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
